@@ -14,6 +14,12 @@ The working example is in [`misc/optshape`](https://github.com/z88dk/z88dk-ext/t
 
 Each web is one CPU and one goal (top row speed preset against the speed reference, bottom row size preset against the size reference). Each spoke is one benchmark task. The outer edge is 100%; each coloured polygon is one compiler. The closer a polygon reaches the edge on a spoke, the closer that compiler is to the best accepted hand lowering for that task and CPU.
 
+### z80 side by side
+
+![optshape z80 speed and size webs](optshape-z80.svg)
+
+The z80 pair: the speed web on the left and the size (minsize) web on the right, with the same conventions as the six-panel radar.
+
 ## Summary indexes
 
 Slice index = geometric mean of the 14 non-float task scores; float index = geometric mean of fadd and fdiv (where a float library exists); balanced = geometric mean of speed and size. A zero in a group makes the index zero.
