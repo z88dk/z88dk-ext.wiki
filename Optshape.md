@@ -8,7 +8,7 @@ optshape measures how effectively a compiler lowers a fixed set of C code shapes
 
 The working example is in [`misc/optshape`](https://github.com/z88dk/z88dk-ext/tree/master/misc/optshape). The design proposal is [z88dk/z88dk#3417](https://github.com/z88dk/z88dk/issues/3417).
 
-Generated 2026-12-19 UTC. z88dk v27871-0d2fc6b766-20261218, llvm-z80 24.0.0git 959cca56d82f, sdcc 3b72e33d5ab0, uc80 0.11.0.
+Generated 2026-12-19 UTC. z88dk v27900-9e4211b85c-20261219, llvm-z80 24.0.0git 959cca56d82f, sdcc 3b72e33d5ab0, uc80 0.14.0.
 
 ## Spider web
 
@@ -33,7 +33,7 @@ One section per CPU that the report measured. The compilers are the columns. A c
 | Compiler | Speed index | Size index | Balanced |
 | --- | ---: | ---: | ---: |
 | sccz80 | 16.3 | 35.1 | 23.9 |
-| 80cc | 40.8 | 41.3 | 41.0 |
+| 80cc | 41.0 | 41.2 | 41.1 |
 | zsdcc | 31.1 | 49.9 | 39.4 |
 | sdcc | 32.7 | 41.3 | 36.7 |
 | llvm-z80 | 45.4 | 63.5 | 53.7 |
@@ -51,10 +51,10 @@ One section per CPU that the report measured. The compilers are the columns. A c
 | rle | 12.0 | 23.8 | 15.5 | 18.0 | 17.7 | 19.2 |
 | switch-op | 13.4 | 49.3 | 38.1 | 35.8 | 55.8 | 41.3 |
 | indirect | 18.7 | 34.7 | 35.7 | 44.7 | 56.1 | 21.9 |
-| word-div | 35.9 | 50.6 | 47.1 | 49.5 | 54.1 | 44.4 |
+| word-div | 35.9 | 51.0 | 47.1 | 49.5 | 54.1 | 44.4 |
 | const-div | 36.8 | 46.8 | 46.2 | 48.2 | 54.8 | 40.3 |
 | hist-rmw | 21.0 | 78.1 | 49.8 | 59.2 | 68.3 | 43.3 |
-| stride-store | 9.9 | 24.9 | 30.9 | 34.6 | 37.1 | 23.7 |
+| stride-store | 9.9 | 26.3 | 30.9 | 34.6 | 37.1 | 23.7 |
 | lib-memcpy | 95.0 | 95.9 | 95.1 | 97.5 | 100.0 | 95.1 |
 | crc32 | 14.4 | 51.7 | 27.7 | 16.1 | 32.9 | — |
 | frame-array | 15.8 | 33.2 | 43.7 | 43.9 | 59.3 | 33.3 |
