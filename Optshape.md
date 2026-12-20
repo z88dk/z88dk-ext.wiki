@@ -8,7 +8,7 @@ optshape measures how effectively a compiler lowers a fixed set of C code shapes
 
 The working example is in [`misc/optshape`](https://github.com/z88dk/z88dk-ext/tree/master/misc/optshape). The design proposal is [z88dk/z88dk#3417](https://github.com/z88dk/z88dk/issues/3417).
 
-Generated 2026-12-19 UTC. z88dk v27900-9e4211b85c-20261219, llvm-z80 24.0.0git 959cca56d82f, sdcc 3b72e33d5ab0, uc80 0.14.0.
+Generated 2026-12-20 UTC. z88dk v27908-1637d2f16b-20261219, llvm-z80 24.0.0git 959cca56d82f, sdcc 168637635022, uc80 0.14.0.
 
 ## Spider web
 
@@ -32,7 +32,7 @@ One section per CPU that the report measured. The compilers are the columns. A c
 
 | Compiler | Speed index | Size index | Balanced |
 | --- | ---: | ---: | ---: |
-| sccz80 | 16.3 | 35.1 | 23.9 |
+| sccz80 | 16.7 | 35.1 | 24.2 |
 | 80cc | 41.0 | 41.2 | 41.1 |
 | zsdcc | 31.1 | 49.9 | 39.4 |
 | sdcc | 32.7 | 41.3 | 36.7 |
@@ -43,14 +43,14 @@ One section per CPU that the report measured. The compilers are the columns. A c
 
 | Task | sccz80 | 80cc | zsdcc | sdcc | llvm-z80 | uc80 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| byte-sum | 6.1 | 28.2 | 20.0 | 20.2 | 56.6 | 15.1 |
+| byte-sum | 6.2 | 28.2 | 20.0 | 20.2 | 56.6 | 15.1 |
 | screen-copy | 4.8 | 40.9 | 11.7 | 11.7 | 36.6 | 9.6 |
 | serial-out | 5.7 | 22.5 | 13.7 | 17.3 | 32.1 | 8.4 |
 | isort | 26.6 | 44.8 | 34.8 | 47.5 | 47.6 | 54.1 |
 | huffman | 18.5 | 40.2 | 26.7 | 27.6 | 28.3 | 49.0 |
 | rle | 12.0 | 23.8 | 15.5 | 18.0 | 17.7 | 19.2 |
-| switch-op | 13.4 | 49.3 | 38.1 | 35.8 | 55.8 | 41.3 |
-| indirect | 18.7 | 34.7 | 35.7 | 44.7 | 56.1 | 21.9 |
+| switch-op | 20.7 | 49.3 | 38.1 | 35.8 | 55.8 | 41.3 |
+| indirect | 18.6 | 34.7 | 35.7 | 44.7 | 56.1 | 21.9 |
 | word-div | 35.9 | 51.0 | 47.1 | 49.5 | 54.1 | 44.4 |
 | const-div | 36.8 | 46.8 | 46.2 | 48.2 | 54.8 | 40.3 |
 | hist-rmw | 21.0 | 78.1 | 49.8 | 59.2 | 68.3 | 43.3 |
@@ -65,13 +65,13 @@ Minsize scores. The size index above is the size preset, not minsize.
 
 | Task | sccz80 | 80cc | zsdcc | sdcc | llvm-z80 | uc80 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| byte-sum | 29.0 | 44.3 | 65.0 | 35.2 | 70.4 | 33.8 |
+| byte-sum | 29.3 | 44.3 | 65.0 | 35.2 | 70.4 | 33.8 |
 | screen-copy | 35.6 | 40.0 | 55.3 | 37.7 | 87.0 | 32.9 |
 | serial-out | 25.5 | 36.8 | 53.1 | 34.3 | 57.1 | 19.5 |
 | isort | 39.9 | 55.6 | 54.3 | 60.8 | 67.9 | 54.3 |
 | huffman | 29.8 | 42.9 | 37.1 | 35.7 | 42.4 | 45.1 |
 | rle | 32.0 | 41.7 | 36.4 | 38.3 | 34.7 | 38.3 |
-| switch-op | 39.4 | 59.5 | 74.6 | 50.8 | 77.7 | 57.5 |
+| switch-op | 39.2 | 59.5 | 74.6 | 50.8 | 77.7 | 57.5 |
 | indirect | 48.3 | 56.2 | 55.9 | 55.3 | 79.0 | 31.6 |
 | word-div | 37.5 | 47.4 | 74.0 | 49.4 | 87.8 | 45.8 |
 | const-div | 36.3 | 58.9 | 43.1 | 38.2 | 90.4 | 36.3 |
@@ -87,21 +87,21 @@ Minsize scores. The size index above is the size preset, not minsize.
 
 | Compiler | Speed index | Size index | Balanced |
 | --- | ---: | ---: | ---: |
-| sccz80 | 17.4 | 38.0 | 25.7 |
+| sccz80 | 18.0 | 38.0 | 26.1 |
 | 80cc | 39.5 | 40.6 | 40.0 |
 
 ### Speed preset
 
 | Task | sccz80 | 80cc |
 | --- | ---: | ---: |
-| byte-sum | 5.9 | 29.2 |
+| byte-sum | 6.0 | 29.2 |
 | screen-copy | 5.7 | 46.7 |
 | serial-out | 10.5 | 39.7 |
 | isort | 27.0 | 42.3 |
 | huffman | 18.5 | 30.4 |
 | rle | 12.2 | 22.4 |
-| switch-op | 14.8 | 50.4 |
-| indirect | 20.7 | 35.5 |
+| switch-op | 22.8 | 50.4 |
+| indirect | 20.6 | 35.5 |
 | word-div | 33.8 | 44.7 |
 | const-div | 35.9 | 43.5 |
 | hist-rmw | 21.1 | 66.7 |
@@ -116,13 +116,13 @@ Minsize scores. The size index above is the size preset, not minsize.
 
 | Task | sccz80 | 80cc |
 | --- | ---: | ---: |
-| byte-sum | 30.5 | 46.0 |
+| byte-sum | 30.9 | 46.0 |
 | screen-copy | 38.4 | 38.9 |
 | serial-out | 29.1 | 40.0 |
 | isort | 42.8 | 54.6 |
 | huffman | 32.8 | 36.3 |
 | rle | 34.5 | 37.7 |
-| switch-op | 46.1 | 64.6 |
+| switch-op | 45.9 | 64.6 |
 | indirect | 57.1 | 65.0 |
 | word-div | 38.4 | 39.7 |
 | const-div | 36.4 | 59.1 |
@@ -138,21 +138,21 @@ Minsize scores. The size index above is the size preset, not minsize.
 
 | Compiler | Speed index | Size index | Balanced |
 | --- | ---: | ---: | ---: |
-| sccz80 | 21.2 | 39.8 | 29.0 |
+| sccz80 | 22.0 | 39.8 | 29.6 |
 | 80cc | 41.3 | 48.4 | 44.7 |
 
 ### Speed preset
 
 | Task | sccz80 | 80cc |
 | --- | ---: | ---: |
-| byte-sum | 8.9 | 31.1 |
+| byte-sum | 9.2 | 31.1 |
 | screen-copy | 7.8 | 44.5 |
 | serial-out | 14.4 | 39.0 |
 | isort | 29.9 | 46.5 |
 | huffman | 22.4 | 36.8 |
 | rle | 14.5 | 23.0 |
-| switch-op | 14.9 | 47.7 |
-| indirect | 23.6 | 35.6 |
+| switch-op | 25.5 | 47.7 |
+| indirect | 23.5 | 35.6 |
 | word-div | 40.2 | 47.7 |
 | const-div | 44.0 | 49.7 |
 | hist-rmw | 34.4 | 68.9 |
@@ -167,13 +167,13 @@ Minsize scores. The size index above is the size preset, not minsize.
 
 | Task | sccz80 | 80cc |
 | --- | ---: | ---: |
-| byte-sum | 29.3 | 42.9 |
+| byte-sum | 29.6 | 42.9 |
 | screen-copy | 38.7 | 42.1 |
 | serial-out | 36.4 | 41.0 |
 | isort | 43.8 | 61.4 |
 | huffman | 34.6 | 43.8 |
 | rle | 35.5 | 40.5 |
-| switch-op | 45.3 | 66.7 |
+| switch-op | 45.2 | 66.7 |
 | indirect | 56.9 | 71.3 |
 | word-div | 42.1 | 44.3 |
 | const-div | 43.1 | 64.1 |
@@ -191,7 +191,7 @@ sm83 is the gbz80 row. Measured cells use `zcc +gb`, `z80asm -mgbz80` and `ticks
 
 | Compiler | Speed index | Size index | Balanced |
 | --- | ---: | ---: | ---: |
-| sccz80 | 17.3 | 36.5 | 25.1 |
+| sccz80 | 18.0 | 36.5 | 25.7 |
 | 80cc | 34.9 | 45.6 | 39.9 |
 | zsdcc | 27.2 | 52.2 | 37.7 |
 
@@ -199,14 +199,14 @@ sm83 is the gbz80 row. Measured cells use `zcc +gb`, `z80asm -mgbz80` and `ticks
 
 | Task | sccz80 | 80cc | zsdcc |
 | --- | ---: | ---: | ---: |
-| byte-sum | 5.5 | 19.4 | 12.7 |
+| byte-sum | 5.6 | 19.4 | 12.7 |
 | screen-copy | 7.7 | 47.6 | 11.7 |
 | serial-out | 10.2 | 26.3 | 18.5 |
 | isort | 25.7 | 42.4 | 38.6 |
 | huffman | 22.3 | 35.9 | 24.1 |
 | rle | 10.3 | 18.0 | 14.1 |
-| switch-op | 11.3 | 44.8 | 24.8 |
-| indirect | 20.1 | 30.8 | 25.5 |
+| switch-op | 20.0 | 44.8 | 24.8 |
+| indirect | 20.2 | 30.8 | 25.5 |
 | word-div | 30.9 | 36.4 | 33.6 |
 | const-div | 31.0 | 40.3 | 40.5 |
 | hist-rmw | 27.5 | 63.2 | 44.5 |
@@ -221,14 +221,14 @@ Minsize scores. The size index above is the size preset, not minsize.
 
 | Task | sccz80 | 80cc | zsdcc |
 | --- | ---: | ---: | ---: |
-| byte-sum | 28.6 | 44.8 | 62.8 |
+| byte-sum | 28.9 | 44.8 | 62.8 |
 | screen-copy | 34.3 | 38.1 | 41.1 |
 | serial-out | 34.8 | 41.0 | 64.0 |
 | isort | 38.3 | 52.6 | 50.5 |
 | huffman | 37.4 | 47.7 | 42.3 |
 | rle | 27.2 | 34.2 | 32.9 |
-| switch-op | 40.9 | 63.8 | 65.1 |
-| indirect | 43.3 | 61.4 | 63.0 |
+| switch-op | 41.1 | 63.8 | 65.1 |
+| indirect | 43.5 | 61.4 | 63.0 |
 | word-div | 36.2 | 45.5 | 60.7 |
 | const-div | 35.7 | 53.1 | 51.5 |
 | hist-rmw | 51.7 | 65.2 | 78.4 |
