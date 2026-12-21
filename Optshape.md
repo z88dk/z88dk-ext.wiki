@@ -8,7 +8,7 @@ optshape measures how effectively a compiler lowers a fixed set of C code shapes
 
 The working example is in [`misc/optshape`](https://github.com/z88dk/z88dk-ext/tree/master/misc/optshape). The design proposal is [z88dk/z88dk#3417](https://github.com/z88dk/z88dk/issues/3417).
 
-Generated 2026-12-20 UTC. z88dk v27908-1637d2f16b-20261219, llvm-z80 24.0.0git 959cca56d82f, sdcc 168637635022, uc80 0.14.0.
+Generated 2026-12-21 UTC. z88dk v27908-1637d2f16b-20261219, llvm-z80 24.0.0git b4f8bfaeaae4, sdcc f709ee88f34f, uc80 0.14.0.
 
 ## Spider web
 
