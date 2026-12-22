@@ -8,7 +8,7 @@ optshape measures how effectively a compiler lowers a fixed set of C code shapes
 
 The working example is in [`misc/optshape`](https://github.com/z88dk/z88dk-ext/tree/master/misc/optshape). The design proposal is [z88dk/z88dk#3417](https://github.com/z88dk/z88dk/issues/3417).
 
-Generated 2026-12-21 UTC. z88dk v27908-1637d2f16b-20261219, llvm-z80 24.0.0git b4f8bfaeaae4, sdcc f709ee88f34f, uc80 0.14.0.
+Generated 2026-12-22 UTC. z88dk v27946-f0aa676f0c-20261222, llvm-z80 24.0.0git b4f8bfaeaae4, sdcc f413c8b4389c, uc80 0.15.0.
 
 ## Spider web
 
@@ -37,7 +37,7 @@ One section per CPU that the report measured. The compilers are the columns. A c
 | zsdcc | 31.1 | 49.9 | 39.4 |
 | sdcc | 32.7 | 41.3 | 36.7 |
 | llvm-z80 | 45.4 | 63.5 | 53.7 |
-| uc80 | 29.2 | 35.6 | 32.2 |
+| uc80 | 29.6 | 35.6 | 32.5 |
 
 ### Speed preset
 
@@ -46,18 +46,18 @@ One section per CPU that the report measured. The compilers are the columns. A c
 | byte-sum | 6.2 | 28.2 | 20.0 | 20.2 | 56.6 | 15.1 |
 | screen-copy | 4.8 | 40.9 | 11.7 | 11.7 | 36.6 | 9.6 |
 | serial-out | 5.7 | 22.5 | 13.7 | 17.3 | 32.1 | 8.4 |
-| isort | 26.6 | 44.8 | 34.8 | 47.5 | 47.6 | 54.1 |
-| huffman | 18.5 | 40.2 | 26.7 | 27.6 | 28.3 | 49.0 |
-| rle | 12.0 | 23.8 | 15.5 | 18.0 | 17.7 | 19.2 |
+| isort | 26.6 | 44.8 | 34.8 | 47.5 | 47.6 | 54.2 |
+| huffman | 18.5 | 40.2 | 26.7 | 27.6 | 28.3 | 49.1 |
+| rle | 12.0 | 23.8 | 15.5 | 18.0 | 17.7 | 19.6 |
 | switch-op | 20.7 | 49.3 | 38.1 | 35.8 | 55.8 | 41.3 |
 | indirect | 18.6 | 34.7 | 35.7 | 44.7 | 56.1 | 21.9 |
 | word-div | 35.9 | 51.0 | 47.1 | 49.5 | 54.1 | 44.4 |
-| const-div | 36.8 | 46.8 | 46.2 | 48.2 | 54.8 | 40.3 |
+| const-div | 36.8 | 46.8 | 46.2 | 48.2 | 54.8 | 42.9 |
 | hist-rmw | 21.0 | 78.1 | 49.8 | 59.2 | 68.3 | 43.3 |
 | stride-store | 9.9 | 26.3 | 30.9 | 34.6 | 37.1 | 23.7 |
 | lib-memcpy | 95.0 | 95.9 | 95.1 | 97.5 | 100.0 | 95.1 |
 | crc32 | 14.4 | 51.7 | 27.7 | 16.1 | 32.9 | — |
-| frame-array | 15.8 | 33.2 | 43.7 | 43.9 | 59.3 | 33.3 |
+| frame-array | 15.8 | 33.2 | 43.7 | 43.9 | 59.3 | 37.5 |
 
 ### Size preset
 
