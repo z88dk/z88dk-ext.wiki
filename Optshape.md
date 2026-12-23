@@ -8,7 +8,7 @@ optshape measures how effectively a compiler lowers a fixed set of C code shapes
 
 The working example is in [`misc/optshape`](https://github.com/z88dk/z88dk-ext/tree/master/misc/optshape). The design proposal is [z88dk/z88dk#3417](https://github.com/z88dk/z88dk/issues/3417).
 
-Generated 2026-12-22 UTC. z88dk v27946-f0aa676f0c-20261222, llvm-z80 24.0.0git b4f8bfaeaae4, sdcc f413c8b4389c, uc80 0.15.0.
+Generated 2026-12-23 UTC. z88dk v27946-f0aa676f0c-20261222, llvm-z80 24.0.0git 0ffb6cd09e9f, sdcc 8fdd508adebd, uc80 0.16.0.
 
 ## Spider web
 
@@ -37,7 +37,7 @@ One section per CPU that the report measured. The compilers are the columns. A c
 | zsdcc | 31.1 | 49.9 | 39.4 |
 | sdcc | 32.7 | 41.3 | 36.7 |
 | llvm-z80 | 45.4 | 63.5 | 53.7 |
-| uc80 | 29.6 | 35.6 | 32.5 |
+| uc80 | 29.7 | 35.6 | 32.5 |
 
 ### Speed preset
 
@@ -56,7 +56,7 @@ One section per CPU that the report measured. The compilers are the columns. A c
 | hist-rmw | 21.0 | 78.1 | 49.8 | 59.2 | 68.3 | 43.3 |
 | stride-store | 9.9 | 26.3 | 30.9 | 34.6 | 37.1 | 23.7 |
 | lib-memcpy | 95.0 | 95.9 | 95.1 | 97.5 | 100.0 | 95.1 |
-| crc32 | 14.4 | 51.7 | 27.7 | 16.1 | 32.9 | — |
+| crc32 | 14.4 | 51.7 | 27.7 | 16.1 | 32.9 | 31.4 |
 | frame-array | 15.8 | 33.2 | 43.7 | 43.9 | 59.3 | 37.5 |
 
 ### Size preset
@@ -237,7 +237,7 @@ Minsize scores. The size index above is the size preset, not minsize.
 | crc32 | 39.3 | 56.5 | 64.9 |
 | frame-array | 35.4 | 54.4 | 70.7 |
 
-[^oracle-exception]: This report has 2 oracle exceptions. The budget is the fair speed class. Beating the reference inside the budget is an oracle fault. A size-goal cell smaller than its reference stays an oracle fault.
+[^oracle-exception]: This report has 0 oracle exceptions. The budget is the fair speed class. Beating the reference inside the budget is an oracle fault. A size-goal cell smaller than its reference stays an oracle fault.
 
 80cc switch-op and word-div pass with the fixed 80cc from [z88dk/z88dk#3418](https://github.com/z88dk/z88dk/pull/3418) (branch fm/80cc-jt-wordpr, commit 954628436c); earlier runs exposed those two 80cc miscompiles and a serial-out use-after-free, all fixed there.
 
