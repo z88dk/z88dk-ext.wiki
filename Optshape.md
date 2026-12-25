@@ -8,7 +8,7 @@ optshape measures how effectively a compiler lowers a fixed set of C code shapes
 
 The working example is in [`misc/optshape`](https://github.com/z88dk/z88dk-ext/tree/master/misc/optshape). The design proposal is [z88dk/z88dk#3417](https://github.com/z88dk/z88dk/issues/3417).
 
-Generated 2026-12-24 UTC. z88dk v28042-71b52c6ee4-20261224, llvm-z80 24.0.0git de3fef4ac45a, sdcc a49281aa2969, uc80 0.16.0.
+Generated 2026-12-25 UTC. z88dk v28087-6701613ad2-20261225, llvm-z80 24.0.0git de3fef4ac45a, sdcc f1ac642b7dba, uc80 0.16.0.
 
 ## Spider web
 
@@ -69,10 +69,10 @@ Minsize scores. The size index above is the size preset, not minsize.
 | screen-copy | 35.6 | 40.0 | 55.3 | 37.7 | 87.0 | 32.9 |
 | serial-out | 25.5 | 40.0 | 53.1 | 34.3 | 57.1 | 19.5 |
 | isort | 39.9 | 55.6 | 54.3 | 60.8 | 67.9 | 54.3 |
-| huffman | 29.8 | 42.9 | 37.1 | 35.7 | 42.4 | 45.1 |
-| rle | 32.0 | 41.7 | 36.4 | 38.3 | 34.7 | 38.3 |
-| switch-op | 39.2 | 59.5 | 74.6 | 50.8 | 77.7 | 57.5 |
-| indirect | 48.3 | 75.2 | 55.9 | 55.3 | 79.0 | 31.6 |
+| huffman | 29.8 | 43.3 | 37.1 | 35.7 | 42.4 | 45.1 |
+| rle | 32.0 | 42.6 | 36.4 | 38.3 | 34.7 | 38.3 |
+| switch-op | 39.1 | 59.5 | 74.6 | 50.8 | 77.7 | 57.5 |
+| indirect | 48.1 | 75.2 | 55.9 | 55.3 | 79.0 | 31.6 |
 | word-div | 37.5 | 47.4 | 74.0 | 49.4 | 87.8 | 45.8 |
 | const-div | 36.3 | 65.4 | 43.1 | 38.2 | 90.4 | 36.3 |
 | hist-rmw | 59.6 | 53.4 | 69.8 | 47.9 | 57.5 | 43.5 |
@@ -122,8 +122,8 @@ Minsize scores. The size index above is the size preset, not minsize.
 | isort | 42.8 | 54.6 |
 | huffman | 32.8 | 36.3 |
 | rle | 34.5 | 37.7 |
-| switch-op | 45.9 | 64.6 |
-| indirect | 57.1 | 86.7 |
+| switch-op | 45.7 | 64.6 |
+| indirect | 56.8 | 86.7 |
 | word-div | 38.4 | 39.7 |
 | const-div | 36.4 | 59.1 |
 | hist-rmw | 63.5 | 73.3 |
@@ -173,8 +173,8 @@ Minsize scores. The size index above is the size preset, not minsize.
 | isort | 43.8 | 61.4 |
 | huffman | 34.6 | 43.8 |
 | rle | 35.5 | 40.5 |
-| switch-op | 45.2 | 66.7 |
-| indirect | 56.9 | 84.2 |
+| switch-op | 45.0 | 66.7 |
+| indirect | 56.6 | 84.2 |
 | word-div | 42.1 | 44.3 |
 | const-div | 43.1 | 64.1 |
 | hist-rmw | 54.9 | 60.9 |
@@ -191,7 +191,7 @@ sm83 is the gbz80 row. Measured cells use `zcc +gb`, `z80asm -mgbz80` and `ticks
 
 | Compiler | Speed index | Size index | Balanced |
 | --- | ---: | ---: | ---: |
-| sccz80 | 18.0 | 36.5 | 25.7 |
+| sccz80 | 18.0 | 36.5 | 25.6 |
 | 80cc | 38.3 | 54.5 | 45.7 |
 | zsdcc | 27.2 | 52.2 | 37.7 |
 
@@ -227,8 +227,8 @@ Minsize scores. The size index above is the size preset, not minsize.
 | isort | 38.3 | 52.6 | 50.5 |
 | huffman | 37.4 | 47.7 | 42.3 |
 | rle | 27.2 | 34.2 | 32.9 |
-| switch-op | 41.1 | 63.8 | 65.1 |
-| indirect | 43.5 | 72.9 | 63.0 |
+| switch-op | 40.9 | 63.8 | 65.1 |
+| indirect | 43.3 | 72.9 | 63.0 |
 | word-div | 36.2 | 45.5 | 60.7 |
 | const-div | 35.7 | 53.1 | 51.5 |
 | hist-rmw | 51.7 | 65.2 | 78.4 |
